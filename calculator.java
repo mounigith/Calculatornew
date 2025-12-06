@@ -9,7 +9,7 @@ public class calculator {
 
 		        Scanner scanner = new Scanner(System.in);
 		        
-		        System.out.println("---- Simple Calculator ----");
+		        System.out.println("Simple Calculator");
 
 		        System.out.print("Enter first number: ");
 		        double num1 = scanner.nextDouble();
